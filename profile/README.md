@@ -32,8 +32,16 @@ Explore the [EELPC engineering project portfolio](https://github.com/EELPC/EELPC
 
 ## Members
 
-| Member | Role or area of interest | GitHub profile |
-| --- | --- | --- |
-| [Add member name] | [Add role or interest] | [Add profile link] |
+| Member | GitHub profile |
+| --- | --- |
+| Lucas Abena | [lucasabena1](https://github.com/lucasabena1) |
+| Daniel Nwafor | [daniel-nwafor](https://github.com/daniel-nwafor) |
+| Calistus Ononogbo | [add profile link] |
+| Sarah Okolo | [add profile link] |
+| Blessing Joseph | [add profile link] |
+| Israel Bode | [add profile link] |
+| Success Benjamin | [add profile link] |
+| Omeiza Abdulkhaliq | [add profile link] |
+| Wisdom Olatunji | [add profile link |
 
 Add member information after it has been confirmed by the club.
