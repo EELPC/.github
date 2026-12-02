@@ -39,9 +39,9 @@ Explore the [EELPC engineering project portfolio](https://github.com/EELPC/EELPC
 | Calistus Ononogbo | [add profile link] |
 | Sarah Okolo | [add profile link] |
 | Blessing Joseph | [add profile link] |
+| Omeiza Abdulkhaliq | [add profile link] |
 | Israel Bode | [add profile link] |
 | Success Benjamin | [add profile link] |
-| Omeiza Abdulkhaliq | [add profile link] |
 | Wisdom Olatunji | [add profile link |
 
 Add member information after it has been confirmed by the club.
